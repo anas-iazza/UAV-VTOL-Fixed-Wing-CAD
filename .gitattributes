@@ -1,0 +1,9 @@
+# Binary CAD and media files
+*.sldprt binary
+*.SLDPRT binary
+*.stl binary
+*.STL binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.pdf binary

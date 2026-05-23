@@ -1,0 +1,20 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# SolidWorks temporary and backup files
+~$*.sldprt
+~$*.sldasm
+~$*.slddrw
+*.bak
+*.tmp
+*.log
+
+# Slicer/export temporary files
+*.gcode
+*.3mf
+*.obj.tmp
+
+# IDE/editor folders
+.vscode/
+.idea/
